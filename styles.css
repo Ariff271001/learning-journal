@@ -105,7 +105,7 @@ footer {
   display: flex;
   flex-direction: column;
 
-  padding: 1.625em 1.25em 2.8125em;
+  padding: 1.625em 1.25em;
 }
 .profile-img {
   width: 182px;
@@ -117,12 +117,17 @@ footer {
     font-size: 2.1875rem;
     color: #151515;
 }
-.profile p{
+.intro {
+  display: flex;
+  flex-direction: column;
+  padding: 0 1.25em 2.8125em;
+}
+.intro p, .profile p{
     font-size: 1rem;
     color: #151515;
     padding: 1em 0;
 }
-.profile h2{
+.intro h2, .profile h2{
     font-size: 1rem;
     color: #151515;
     padding-top: 1em;
@@ -131,7 +136,7 @@ footer {
 .underline {
   text-decoration: underline;
 }
-/* Desktop */
-@media (min-width: 1024px) {
-  /* Styles for desktop and up */
+/* Tablet & Desktop */
+@media (min-width: 530px) {
+  
 }
